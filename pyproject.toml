@@ -58,7 +58,7 @@ dev = [
 # Only the L4 scenario tier (tests/scenarios/) needs the Anthropic SDK to drive a
 # real model. Kept separate so the core has zero Anthropic-SDK dependency.
 scenarios = [
-    "anthropic>=0.40,<1",
+    "anthropic>=0.40,<2",
 ]
 
 [project.scripts]
